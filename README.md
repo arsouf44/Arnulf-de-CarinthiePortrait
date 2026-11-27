@@ -8,8 +8,6 @@ Restitution tridimensionnelle du buste figuré sur les sceaux impériaux d’Arn
 
 La fibule reprend les six pétales, les volutes en filigrane et la bordure perlée du médaillon fourni pour cette version. La photographie guide le contour et le décor. L’épaisseur du métal et la hauteur du dôme central sont des choix de restitution. Le manteau ocre et la tunique violette ont chacun leur texture de tissage. Les motifs dorés de la tunique se raccordent à l’épaule.
 
-**[Télécharger le buste 3D avec textures intégrées · GLB, 62 Mo](https://github.com/arsouf44/Arnulf-de-CarinthiePortrait/releases/download/edition-896-fibule-florale/Arnulf_fibule_florale.glb)** · [Ouvrir la scène modifiable dans Blender · 157 Mo](https://github.com/arsouf44/Arnulf-de-CarinthiePortrait/releases/download/edition-896-fibule-florale/Arnulf_fibule_florale.blend)
-
 [Détail de la fibule](outputs/Fibule_florale/Fibule_detail.png) · [Tissage du manteau](outputs/Fibule_florale/Tissage_manteau.png) · [Tissage de la tunique](outputs/Fibule_florale/Tissage_tunique.png)
 
 ## Modèles et archives de l’édition initiale
