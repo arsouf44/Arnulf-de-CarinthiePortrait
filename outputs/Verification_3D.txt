@@ -1,0 +1,26 @@
+Contrôle des fichiers 3D — Arnulf, étude de 896
+Réouverture dans Blender 5.0.1
+
+Scène native : 71 objets, 25 images intégrées.
+Scan éditable : 8844 sommets de base. Ouverture des paupières active. Variante du profil disponible dans les clés de forme.
+20416 mèches dans 12 objets courbes.
+Tête évaluée dans le buste haute densité : 1,033,372 triangles.
+
+Manteau • textile ocre doré : cinq cartes photographiques 4K intégrées. Les dimensions minimales ont été relues dans Blender.
+Tunique • textile violacé à motifs : cinq cartes photographiques 4K intégrées. Les dimensions minimales ont été relues dans Blender.
+Le drapé simulé est actif dans la scène. Ses positions évaluées sont figées dans les maillages d’échange.
+Arnulf_896_interactif.glb : 59 maillages, 1,431,750 triangles, 21 images embarquées. Encombrement XYZ 308.3 × 286.9 × 441.1 mm.
+   Peau • photographie originale du donneur : carte de normales embarquée.
+   Or travaillé • analogie viennoise : carte de normales embarquée.
+   Tunique • textile violacé à motifs : carte de normales embarquée.
+   Manteau • textile ocre doré : carte de normales embarquée.
+Arnulf_896_leger.glb : 59 maillages, 386,457 triangles, 21 images embarquées. Encombrement XYZ 308.0 × 287.1 × 441.1 mm.
+Diademe.glb : 37 maillages, 146,016 triangles, 8 images embarquées. Encombrement XYZ 148.6 × 189.6 × 124.3 mm.
+Fibule.glb : 6 maillages, 46,940 triangles, 4 images embarquées. Encombrement XYZ 84.4 × 50.9 × 49.3 mm.
+Tete_chevelee.glb : 8 maillages, 913,612 triangles, 5 images embarquées. Encombrement XYZ 161.7 × 202.0 × 264.2 mm.
+Tete_nue.glb : 2 maillages, 66,436 triangles, 4 images embarquées. Encombrement XYZ 153.4 × 193.9 × 247.6 mm.
+Tete_variante_profil.glb : 2 maillages, 66,436 triangles, 4 images embarquées. Encombrement XYZ 153.4 × 193.1 × 247.6 mm.
+Vetement.glb : 8 maillages, 325,182 triangles, 8 images embarquées. Encombrement XYZ 308.3 × 286.9 × 211.4 mm.
+
+OBJ réimporté : 59 maillages, encombrement 308.3 × 286.9 × 441.1 mm. Les 23 chemins de cartes du MTL existent.
+Les dimensions décrivent le modèle de présentation. Elles ne mesurent pas le souverain.

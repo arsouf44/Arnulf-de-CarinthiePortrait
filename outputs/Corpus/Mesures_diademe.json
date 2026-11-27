@@ -1,0 +1,223 @@
+{
+  "capture_px": [
+    1030,
+    702
+  ],
+  "origine": "angle supérieur gauche",
+  "image_source": "Stiftsarchiv St. Gallen, A1 A6, sceau-detail",
+  "bord_haut": [
+    [
+      110,
+      404
+    ],
+    [
+      690,
+      150
+    ]
+  ],
+  "bord_bas": [
+    [
+      110,
+      522
+    ],
+    [
+      685,
+      248
+    ]
+  ],
+  "champ_du_relief_lateral": [
+    [
+      624,
+      229
+    ],
+    [
+      631,
+      209
+    ],
+    [
+      647,
+      197
+    ],
+    [
+      662,
+      198
+    ],
+    [
+      674,
+      211
+    ],
+    [
+      671,
+      222
+    ],
+    [
+      662,
+      230
+    ],
+    [
+      640,
+      232
+    ]
+  ],
+  "saillies_au_front_centres_approximatifs": [
+    [
+      725,
+      156
+    ],
+    [
+      740,
+      210
+    ]
+  ],
+  "axes_de_sillons_choisis": [
+    [
+      [
+        317,
+        27
+      ],
+      [
+        251,
+        106
+      ],
+      [
+        210,
+        207
+      ],
+      [
+        184,
+        308
+      ]
+    ],
+    [
+      [
+        267,
+        49
+      ],
+      [
+        203,
+        137
+      ],
+      [
+        172,
+        237
+      ],
+      [
+        151,
+        348
+      ]
+    ],
+    [
+      [
+        216,
+        86
+      ],
+      [
+        166,
+        173
+      ],
+      [
+        132,
+        281
+      ],
+      [
+        107,
+        382
+      ]
+    ],
+    [
+      [
+        190,
+        508
+      ],
+      [
+        170,
+        560
+      ],
+      [
+        158,
+        623
+      ],
+      [
+        161,
+        675
+      ]
+    ],
+    [
+      [
+        274,
+        462
+      ],
+      [
+        253,
+        540
+      ],
+      [
+        252,
+        610
+      ],
+      [
+        271,
+        663
+      ]
+    ]
+  ],
+  "statut": "La plage détourée comprend la transition avec la cire. Les limites centrales au front et les groupes capillaires sont incertains.",
+  "calage_capture_vers_original": {
+    "echelle": 0.8850000000000003,
+    "translation_xy": [
+      1528.0,
+      1256.0
+    ],
+    "correlation_normalisee_indicative": 0.9615186312683732
+  },
+  "modele_3D": {
+    "encombrement extÃ©rieur mÃ©dian transversal et antÃ©ropostÃ©rieur, en projection horizontale mm": [
+      148.6,
+      178.5
+    ],
+    "largeur verticale de section avant et arriÃ¨re nominale mm": [
+      28.5,
+      31.5
+    ],
+    "Ã©paisseur radiale au milieu du jonc mm": 3.46,
+    "sertissures": [
+      {
+        "position": "flanc visible",
+        "pierre_hypothÃ©tique": "Saphir",
+        "axes rÃ©els du maillage dans le plan en mm": [
+          15.65,
+          12.11
+        ],
+        "saillie du sommet au-dessus du support en mm": 7.37
+      },
+      {
+        "position": "flanc restituÃ© par symÃ©trie",
+        "pierre_hypothÃ©tique": "Saphir",
+        "axes rÃ©els du maillage dans le plan en mm": [
+          15.49,
+          12.03
+        ],
+        "saillie du sommet au-dessus du support en mm": 7.37
+      },
+      {
+        "position": "front infÃ©rieur",
+        "pierre_hypothÃ©tique": "Grenat",
+        "axes rÃ©els du maillage dans le plan en mm": [
+          9.83,
+          8.63
+        ],
+        "saillie du sommet au-dessus du support en mm": 4.72
+      },
+      {
+        "position": "front supÃ©rieur",
+        "pierre_hypothÃ©tique": "Emeraude",
+        "axes rÃ©els du maillage dans le plan en mm": [
+          10.85,
+          8.85
+        ],
+        "saillie du sommet au-dessus du support en mm": 5.19
+      }
+    ],
+    "brins individuels": 20416
+  }
+}

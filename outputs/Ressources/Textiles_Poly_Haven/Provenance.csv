@@ -1,0 +1,11 @@
+﻿Usage;Carte;Nom local;Original Poly Haven;MD5 vérifié contre API
+Manteau;Diffuse;satin_Diffuse.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/crepe_satin/crepe_satin_diff_4k.jpg;11408363e5f9c8df0dfbdfd476eafff1
+Manteau;nor_gl;satin_nor_gl.png;https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/crepe_satin/crepe_satin_nor_gl_4k.png;4462bbf9a16eb4cda206cfd817388a8c
+Manteau;Rough;satin_Rough.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/crepe_satin/crepe_satin_rough_4k.jpg;6342a0a87c6ef2e31f93e5c49f898082
+Manteau;anisotropy_strength;satin_anisotropy_strength.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/crepe_satin/crepe_satin_anisotropy_strength_4k.jpg;1eb03bdd6d7c4107457de6f46ac882e5
+Manteau;anisotropy_rotation;satin_anisotropy_rotation.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/crepe_satin/crepe_satin_anisotropy_rotation_4k.jpg;b2ae1eaa52f18de75d6ce420abbd889e
+Tunique;Diffuse;lin_Diffuse.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rough_linen/rough_linen_diff_4k.jpg;8baff705eca1ecca5eefce25563b4b78
+Tunique;nor_gl;lin_nor_gl.png;https://dl.polyhaven.org/file/ph-assets/Textures/png/4k/rough_linen/rough_linen_nor_gl_4k.png;43180ccade92ad31707b3e643feafd10
+Tunique;Rough;lin_Rough.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rough_linen/rough_linen_rough_4k.jpg;a24abb488923d12f67a34d4e32101efa
+Tunique;anisotropy_strength;lin_anisotropy_strength.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rough_linen/rough_linen_anisotropy_strength_4k.jpg;65cc00e79d32df196b10421bcc1a1577
+Tunique;anisotropy_rotation;lin_anisotropy_rotation.jpg;https://dl.polyhaven.org/file/ph-assets/Textures/jpg/4k/rough_linen/rough_linen_anisotropy_rotation_4k.jpg;77f1c6c26c78205d1242b0b25bf13543

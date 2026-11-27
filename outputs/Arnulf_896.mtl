@@ -1,0 +1,187 @@
+# Blender 5.0.1 MTL File: 'Arnulf_896_etude.blend'
+# www.blender.org
+
+newmtl Cabochon_poli_•_Emeraude.002
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.580000
+d 1.000000
+illum 2
+map_Kd Textures/Emeraude_cabochon.jpg
+map_Ns Textures/Emeraude_poli.jpg
+
+newmtl Cabochon_poli_•_Grenat
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.760000
+d 1.000000
+illum 2
+map_Kd Textures/Grenat_cabochon.jpg
+map_Ns Textures/Grenat_poli.jpg
+
+newmtl Cabochon_poli_•_Grenat.002
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.760000
+d 1.000000
+illum 2
+map_Kd Textures/Grenat_cabochon.jpg
+map_Ns Textures/Grenat_poli.jpg
+
+newmtl Cabochon_poli_•_Saphir.002
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.760000
+d 1.000000
+illum 2
+map_Kd Textures/Saphir_cabochon.jpg
+map_Ns Textures/Saphir_poli.jpg
+
+newmtl Cheveux_•_0
+Ns 202.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.047000 0.022000 0.015000
+Ks 0.280000 0.280000 0.280000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Cheveux_•_1
+Ns 202.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.065000 0.032000 0.020000
+Ks 0.280000 0.280000 0.280000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Cheveux_•_2
+Ns 202.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.034000 0.016000 0.011000
+Ks 0.280000 0.280000 0.280000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Cheveux_•_3
+Ns 202.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.085000 0.048000 0.031000
+Ks 0.280000 0.280000 0.280000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Fil_teint_•_bord_du_manteau
+Ns 102.399994
+Ka 1.000000 1.000000 1.000000
+Kd 0.300000 0.118000 0.067000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+
+newmtl Filets_polis
+Ns 577.599976
+Ka 0.840000 0.840000 0.840000
+Kd 0.700000 0.430000 0.180000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+
+newmtl Iris_brun_•_convention_de_visualisation
+Ns 608.399963
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd Textures/Iris_MakeHuman.png
+map_d Textures/Iris_MakeHuman.png
+
+newmtl Manteau_•_textile_ocre_doré
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Textures/Manteau_couleur_photo4K.jpg
+map_Ns Textures/Manteau_rugosite_photo4K.jpg
+map_Bump -bm 0.720000 Textures/Manteau_normales_photo4K.jpg
+
+newmtl Mèches_•_filaments_et_ombres_dans_la_masse.002
+Ns 96.099998
+Ka 1.000000 1.000000 1.000000
+Ks 0.140000 0.140000 0.140000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Textures/Meches_filaments.jpg
+
+newmtl Métal_en_retrait
+Ns 324.899994
+Ka 0.690000 0.690000 0.690000
+Kd 0.240000 0.118000 0.048000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+
+newmtl Métal_satiné_•_hypothèse_pour_la_fibule.001
+Ns 260.100006
+Ka 0.820000 0.820000 0.820000
+Kd 0.520000 0.339000 0.154000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Bump -bm 0.090000 Textures/Or_normales_2048.png
+
+newmtl Or_travaillé_•_analogie_viennoise
+Ka 0.950000 0.950000 0.950000
+Kd 0.820000 0.524000 0.161000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3
+map_Ns Textures/Or_rugosite_2048.png
+map_Bump -bm 0.140000 Textures/Or_normales_2048.png
+
+newmtl Peau_•_photographie_originale_du_donneur
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Textures/Peau_couleur_4096.jpg
+map_Ns Textures/Peau_rugosite_4096.png
+map_Bump -bm 0.700000 Textures/Peau_normales_4096.png
+
+newmtl Tunique_•_textile_violacé_à_motifs
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd Textures/Tunique_couleur_photo4K.jpg
+map_Ns Textures/Tunique_rugosite_photo4K.jpg
+map_Bump -bm 0.720000 Textures/Tunique_normales_photo4K.jpg
